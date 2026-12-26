@@ -670,4 +670,12 @@ footer{padding-bottom:120px!important}
  .hero-grid>.fx-hero-photo{margin-top:8px}
 }
 </style><!--fx2-end-->
-</body></html>
+<style id="fx3-fix-marcos">
+/* fx3: hero hamburguer inteiro sem corte lateral, proporcao real da foto 1100x1375 */
+.heroimg{margin:0!important;justify-self:center!important;width:min(500px,100%)!important}
+.heroimg img{width:100%!important;height:auto!important;aspect-ratio:1100/1375!important;max-height:76svh!important;object-fit:contain!important;object-position:center!important;transform:none!important;background:#05070d!important;padding:0!important;box-sizing:border-box!important}
+@media(max-width:820px){
+ .heroimg{width:min(430px,100%)!important}
+ .heroimg img{height:auto!important;max-height:none!important}
+}
+</style></body></html>
